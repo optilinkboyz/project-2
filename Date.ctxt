@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Date
+comment0.text=\r\n\ A\ date\ class\ with\ constructor\ and\ methods.\r\n\r\n\ @author\ Nelson\ Enoh\r\n\ @version\ 04.10.25\r\n
+comment1.params=year\ month\ day
+comment1.target=Date(int,\ int,\ int)
+comment1.text=\r\n\ Create\ new\ object\ of\ the\ class\ in\ the\ constructor\r\n
+comment2.params=
+comment2.target=Date\ copy()
+comment3.params=year\ month\ day
+comment3.target=void\ setDate(int,\ int,\ int)
+comment4.params=
+comment4.target=java.lang.String\ getString()
+comment5.params=otherDate
+comment5.target=boolean\ isBefore(Date)
+comment5.text=\r\n\ returns\ true\ is\ other\ date\r\n
+numComments=6

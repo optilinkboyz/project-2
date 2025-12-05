@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=DateTime
+comment1.params=d\ t
+comment1.target=DateTime(Date,\ Time)
+comment1.text=\r\n\ First\ Constructor\r\n
+comment2.params=year\ month\ day\ hours\ minutes
+comment2.target=DateTime(int,\ int,\ int,\ int,\ int)
+comment2.text=\r\n\ Second\ Constructor\r\n
+comment3.params=year\ month\ day
+comment3.target=void\ setDate1(int,\ int,\ int)
+comment3.text=\r\n\ Reset\ date\ by\ calling\ setDate\ from\ the\ date\ class\r\n\ \r\n
+comment4.params=aDate
+comment4.target=void\ setDate2(Date)
+comment5.params=
+comment5.target=java.lang.String\ getString()
+comment5.text=\r\n\ Returns\ full\ timestamp\ as\ a\ formatted\ string\r\n
+comment6.params=otherDateTime
+comment6.target=boolean\ isBefore(DateTime)
+comment6.text=\r\n\ Retruns\ true\ if\ this\ date\ is\ before\ another\ date\r\n
+numComments=7

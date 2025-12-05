@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Item
+comment1.params=p\ n
+comment1.target=Item(int,\ java.lang.String)
+comment2.params=
+comment2.target=int\ getPrice()
+comment3.params=
+comment3.target=java.lang.String\ getName()
+numComments=4

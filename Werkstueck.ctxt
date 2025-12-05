@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Werkstueck
+comment0.text=\r\n\ Stellt\ ein\ Werkstueck\ dar,\ das\ auf\ einem\ Fliessband\ befoerdert\ wird\ und\ mit\ einer\ \ \r\n\ Nummer\ gekennzeichnet\ ist.\r\n
+comment1.params=nr
+comment1.target=Werkstueck(int)
+comment1.text=\r\n\ Erzeugt\ ein\ Werkstueck\ mit\ der\ angegebenen\ Nummer.\r\n
+comment2.params=
+comment2.target=int\ getNr()
+comment2.text=\r\n\ Liefert\ die\ Nummer\ des\ Werkstuecks.\r\n
+comment3.params=
+comment3.target=boolean\ isAmFliessband()
+comment3.text=\r\n\ Soll\ genau\ dann\ true\ liefern,\ wenn\ sich\ das\ Werkstueck\ am\ Fliessband\ befindet.\ \r\n
+comment4.params=
+comment4.target=void\ kommtAufsFliessband()
+comment4.text=\r\n\ Teilt\ dem\ Werkstueck\ mit,\ dass\ es\ auf\ das\ Fliessband\ gelegt\ wird.\r\n
+comment5.params=
+comment5.target=void\ verlaesstFliessband()
+comment5.text=\r\n\ Teilt\ dem\ Werkstueck\ mit,\ dass\ es\ vom\ Fliessband\ herunter\ genommen\ wird.\r\n
+numComments=6

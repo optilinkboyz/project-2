@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=VendingMachine
+comment1.params=
+comment1.target=VendingMachine()
+comment2.params=i
+comment2.target=void\ addItem(Item)
+comment3.params=amount
+comment3.target=void\ pay(int)
+comment4.params=name
+comment4.target=Item\ getItem(java.lang.String)
+comment5.params=
+comment5.target=int\ getChange()
+numComments=6

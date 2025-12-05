@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Muenze
+comment0.text=\r\n\ Klasse\ Muenze\ \r\n\r\n\ Ronald\ Ortner,\ 2.10.2024\r\n
+comment1.params=w
+comment1.target=Muenze(int)
+comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ Muenze\r\n
+comment2.params=
+comment2.target=int\ getWert()
+comment2.text=\r\n\ gibt\ Wert\ der\ Muenze\ zurueck\r\n
+numComments=3

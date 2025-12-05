@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Fliessband
+comment0.text=\r\n\ Represents\ a\ conveyor\ belt\ (Fliessband)\ with\ a\ fixed\ number\ of\ positions.\r\n
+comment1.params=
+comment1.target=Fliessband()
+comment2.params=stueck
+comment2.target=boolean\ put(Werkstueck)
+comment2.text=\r\n\ Places\ the\ workpiece\ on\ the\ first\ position\ of\ the\ conveyor\ belt\ and\ returns\ true\ if\ successful.\r\n\ If\ the\ first\ position\ is\ already\ occupied,\ the\ workpiece\ is\ not\ placed\ and\ false\ is\ returned.\r\n\ (stueck\ must\ not\ be\ null)\r\n
+comment3.params=i
+comment3.target=Werkstueck\ remove(int)
+comment3.text=\r\n\ Removes\ the\ workpiece\ at\ position\ i\ (0\ <\=\ i\ <\ BANDGROESSE)\ from\ the\ conveyor\ belt\ and\ returns\ it.\r\n\ If\ there\ is\ no\ workpiece\ at\ that\ position,\ returns\ null.\r\n
+comment4.params=
+comment4.target=Werkstueck\ turn()
+comment4.text=\r\n\ Moves\ the\ conveyor\ belt\ one\ position\ forward\ and\ returns\ the\ workpiece\ that\ leaves\ the\ belt.\r\n\ If\ no\ workpiece\ leaves\ the\ belt,\ returns\ null.\r\n
+numComments=5

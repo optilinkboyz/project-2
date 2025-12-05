@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Time
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Time\ here.\r\n\r\n\ @author\ Nelson\ Enoh\r\n\ @version\ 04.10.25\r\n
+comment1.params=hours\ minutes
+comment1.target=Time(int,\ int)
+comment2.params=
+comment2.target=Time\ copy()
+comment3.params=
+comment3.target=java.lang.String\ getString()
+comment4.params=otherTime
+comment4.target=boolean\ isBefore(Time)
+comment4.text=\r\n\ Returns\ true\ if\ this\ time\ is\ before\ another\ time\r\n\ \r\n
+numComments=5

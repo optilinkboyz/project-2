@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=Dominospiel
+comment1.params=dieSteine
+comment1.target=boolean\ isKorrekt(java.util.ArrayList)
+comment2.params=dominoes
+comment2.target=void\ sort(java.util.List)
+comment2.text=\r\n\ Sorts\ dominoes\ by\ total\ points\ (ascending),\ then\ by\ difference\ (ascending)\r\n
+numComments=3

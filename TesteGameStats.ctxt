@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=TesteGameStats
+comment1.params=
+comment1.target=void\ testWinningGoalForHomeTeam()
+comment2.params=
+comment2.target=void\ testDrawReturnsNull()
+comment3.params=
+comment3.target=void\ testNoGoals()
+numComments=4

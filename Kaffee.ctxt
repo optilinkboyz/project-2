@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Kaffee
+comment0.text=\r\n\ Klasse\ Kaffee\ (nicht\ zu\ testen)\r\n
+comment1.params=
+comment1.target=int\ getZucker()
+comment1.text=\r\n\ gibt\ Zuckermenge\ des\ Kaffees\ zurueck\r\n
+comment2.params=
+comment2.target=boolean\ getMilch()
+comment2.text=\r\n\ gibt\ zurueck,\ ob\ Milch\ im\ Kaffee\r\n
+comment3.params=
+comment3.target=double\ getMenge()
+comment3.text=\r\n\ gibt\ Menge\ des\ Kaffees\ zurueck\r\n
+comment4.params=gross
+comment4.target=Kaffee(boolean)
+comment4.text=\r\n\ erstellt\ einen\ Kaffee\ ohne\ Milch\ und\ ohne\ Zucker\r\n
+comment5.params=zucker
+comment5.target=void\ gibZuckerHinzu(int)
+comment5.text=\r\n\ fuegt\ die\ angegebene\ Menge\ an\ Zucker\ hinzu\r\n
+comment6.params=
+comment6.target=void\ gibMilchHinzu()
+comment6.text=\r\n\ fuegt\ Milch\ hinzu\r\n
+numComments=7

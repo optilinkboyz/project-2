@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Game
+comment1.params=t1\ t2\ goals
+comment1.target=Game(java.lang.String,\ java.lang.String,\ java.util.TreeSet)
+comment2.params=g
+comment2.target=void\ addGoal(Goal)
+comment3.params=
+comment3.target=java.lang.String\ getHomeTeam()
+comment4.params=
+comment4.target=java.lang.String\ getGuestTeam()
+comment5.params=
+comment5.target=java.util.ArrayList\ getAllGoals()
+numComments=6

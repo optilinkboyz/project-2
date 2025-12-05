@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Dominostein
+comment1.params=p
+comment1.target=Dominostein(int[])
+comment2.params=p1\ p2
+comment2.target=Dominostein(int,\ int)
+comment3.params=
+comment3.target=int[]\ getPunkte()
+numComments=4

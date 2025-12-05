@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Kasse
+comment0.text=\r\n\ Klasse\ Kasse\ zur\ Verwaltung\ von\ Muenzen\r\n\r\n\ R.Ortner,\ 3.10.2024\r\n
+comment1.params=
+comment1.target=Kasse()
+comment1.text=\r\n\ erstellt\ leer\ Kasse\r\n
+comment2.params=m
+comment2.target=void\ einzahlen(Muenze)
+comment2.text=\r\n\ zahlt\ Muenze\ m\ in\ die\ Kasse\ ein\r\n
+comment3.params=betrag
+comment3.target=java.util.ArrayList\ auszahlen(int)
+comment3.text=\r\n\ versucht,\ den\ Betrag\ in\ Muenzen\ auszuzahlen,\r\n\ die\ zurueckgegeben\ werden\r\n
+comment4.params=
+comment4.target=int\ getSumme()
+comment4.text=\r\n\ gibt\ Gesamtbetrag\ in\ Kasse\ zurueck\r\n
+numComments=5
